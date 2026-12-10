@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b5d4a">
+  <meta name="description" content="Galeri kegiatan, pembelajaran, ekstrakurikuler, dan fasilitas SMA Cendikia. Dilengkapi filter kategori dan keterangan sumber gambar.">
+  <meta property="og:title" content="Galeri — SMA Cendikia">
+  <meta property="og:description" content="Potret kegiatan belajar, ekstrakurikuler, dan fasilitas SMA Cendikia.">
+  <meta property="og:type" content="website">
+  <title>Galeri — SMA Cendikia</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5d4a'/%3E%3Cpath d='M16 22h14c3 0 5 2 5 5v18c-2-3-5-4-8-4H16V22Z' fill='%23fff'/%3E%3Cpath d='M48 22H34c-3 0-5 2-5 5v18c2-3 5-4 8-4h11V22Z' fill='%23e8bd6b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="SMA Cendikia — Beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="presentation" focusable="false">
+            <path d="M24 3 43 10v12c0 11-8 19-19 23C13 41 5 33 5 22V10L24 3Z" fill="#0b5d4a"/>
+            <path d="M15 17h7c2.2 0 4 1.8 4 4v12.5c-1.6-1.7-3.8-2.5-6.2-2.5H15V17Z" fill="#ffffff"/>
+            <path d="M33 17h-7c-2.2 0-4 1.8-4 4v12.5c1.6-1.7 3.8-2.5 6.2-2.5H33V17Z" fill="#e8bd6b"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>SMA Cendikia</strong>
+          <small>Unggul · Berkarakter</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Beranda</a></li>
+          <li><a class="nav-link" href="profil.html">Profil</a></li>
+          <li><a class="nav-link" href="program.html">Program</a></li>
+          <li><a class="nav-link" href="ppdb.html">PPDB</a></li>
+          <li><a class="nav-link" href="galeri.html" aria-current="page">Galeri</a></li>
+          <li><a class="nav-link" href="kontak.html">Kontak</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="ppdb.html">Daftar PPDB</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ==================== HERO HALAMAN ==================== -->
+    <section class="page-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li><a href="index.html">Beranda</a></li>
+            <li aria-current="page">Galeri</li>
+          </ol>
+        </nav>
+        <p class="eyebrow eyebrow--light">Dokumentasi Kegiatan</p>
+        <h1>Galeri Cendikia</h1>
+        <p>
+          Jelajahi potret pembelajaran, ekstrakurikuler, fasilitas, dan momen kebersamaan yang
+          membentuk pengalaman belajar di SMA Cendikia.
+        </p>
+        <div class="page-hero-meta">
+          <span>14 foto</span>
+          <span>4 kategori</span>
+          <span>Sumber: Unsplash</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALERI ==================== -->
+    <section class="section" id="galeri">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Jelajahi Momen</p>
+          <h2>Setiap sudut sekolah punya cerita</h2>
+          <p>
+            Gunakan filter kategori untuk melihat momen akademik, ekstrakurikuler, fasilitas,
+            dan kegiatan sekolah. Seluruh foto merupakan ilustrasi dari Unsplash.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter kategori galeri">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">
+            Semua <span>14</span>
+          </button>
+          <button class="filter-btn" type="button" data-filter="akademik" aria-pressed="false">
+            Akademik <span>5</span>
+          </button>
+          <button class="filter-btn" type="button" data-filter="ekstrakurikuler" aria-pressed="false">
+            Ekstrakurikuler <span>3</span>
+          </button>
+          <button class="filter-btn" type="button" data-filter="fasilitas" aria-pressed="false">
+            Fasilitas <span>3</span>
+          </button>
+          <button class="filter-btn" type="button" data-filter="kegiatan" aria-pressed="false">
+            Kegiatan <span>3</span>
+          </button>
+        </div>
+        <p class="filter-status" id="galleryStatus" aria-live="polite">Menampilkan 14 dari 14 foto.</p>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item" data-category="akademik">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1596495578065-6e0763fa1178?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi siswa melakukan praktik di laboratorium sains" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Akademik</span>
+              <h3>Praktik Laboratorium Sains</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="akademik">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi siswa berdiskusi dalam kelompok belajar" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Akademik</span>
+              <h3>Diskusi Kelompok di Kelas</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="akademik">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi suasana perpustakaan dengan rak buku dan meja baca" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Akademik</span>
+              <h3>Budaya Literasi di Perpustakaan</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="akademik">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi siswa belajar pemrograman dengan laptop" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Akademik</span>
+              <h3>Kelas Literasi Digital</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="akademik">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi siswa menulis catatan di meja belajar" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Akademik</span>
+              <h3>Menumbuhkan Kebiasaan Menulis</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="ekstrakurikuler">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi pemain basket di lapangan" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Ekstrakurikuler</span>
+              <h3>Latihan Tim Basket</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="ekstrakurikuler">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1544531586-fde5298cdd40?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi rapat dan diskusi kelompok pengurus organisasi" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Ekstrakurikuler</span>
+              <h3>Rapat Pengurus OSIS</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="ekstrakurikuler">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi panggung dengan cahaya lampu pada acara festival sekolah" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Ekstrakurikuler</span>
+              <h3>Panggung Festival Cendikia</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="fasilitas">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi gedung sekolah dengan halaman hijau" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Fasilitas</span>
+              <h3>Gedung Utama Sekolah</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="fasilitas">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi rak buku dan area baca perpustakaan" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Fasilitas</span>
+              <h3>Ruang Baca Perpustakaan</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="fasilitas">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi ruang kelas dengan meja dan kursi belajar" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Fasilitas</span>
+              <h3>Ruang Kelas yang Nyaman</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="kegiatan">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi suasana pembelajaran interaktif di kelas" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Kegiatan</span>
+              <h3>Suasana Pembelajaran di Kelas</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="kegiatan">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi seminar dan kuliah umum di aula" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Kegiatan</span>
+              <h3>Kunjungan Studi dan Seminar</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="kegiatan">
+            <div class="gallery-media">
+              <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ilustrasi perlengkapan seni lukis dan kreativitas" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="gallery-caption">
+              <span class="gallery-cat">Kegiatan</span>
+              <h3>Eksplorasi Kreativitas Seni</h3>
+              <p class="gallery-credit">Sumber: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="credit-note">
+          <strong>Kredit gambar:</strong> seluruh foto pada halaman galeri ini bersumber dari
+          <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>
+          dan digunakan sebagai ilustrasi kegiatan serta fasilitas sekolah fiktif SMA Cendikia.
+          Setiap gambar telah mencantumkan keterangan sumber di bawahnya. Foto tidak menggambarkan
+          lokasi atau identitas sebenarnya dari sekolah.
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <p class="eyebrow eyebrow--light">Kunjungi Sekolah</p>
+            <h2>Ingin merasakan suasana Cendikia secara langsung?</h2>
+            <p>
+              Kami membuka kesempatan kunjungan sekolah bagi calon siswa dan orang tua. Hubungi
+              panitia untuk mengatur jadwal yang sesuai.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-accent" href="kontak.html">Jadwalkan Kunjungan</a>
+            <a class="btn btn-outline" href="ppdb.html">Info PPDB</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="SMA Cendikia — Beranda">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 48 48" role="presentation" focusable="false">
+                <path d="M24 3 43 10v12c0 11-8 19-19 23C13 41 5 33 5 22V10L24 3Z" fill="#0b5d4a"/>
+                <path d="M15 17h7c2.2 0 4 1.8 4 4v12.5c-1.6-1.7-3.8-2.5-6.2-2.5H15V17Z" fill="#ffffff"/>
+                <path d="M33 17h-7c-2.2 0-4 1.8-4 4v12.5c1.6-1.7 3.8-2.5 6.2-2.5H33V17Z" fill="#e8bd6b"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <strong>SMA Cendikia</strong>
+              <small>Unggul · Berkarakter</small>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Sekolah menengah atas yang berkomitmen melahirkan generasi berilmu, berkarakter,
+            dan berdaya saing global melalui pendidikan yang bermakna.
+          </p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram SMA Cendikia (tautan contoh)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook SMA Cendikia (tautan contoh)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V5h-3c-2.8 0-5 2.2-5 5v2H6v4h3v6h4v-6h3l1-4h-4V9c0-.6.4-1 1-1Z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube SMA Cendikia (tautan contoh)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12s0-3.7-.5-5.4c-.3-.9-1-1.6-1.9-1.9C17.9 4.2 12 4.2 12 4.2s-5.9 0-7.6.4c-.9.3-1.6 1-1.9 1.9C2 8.3 2 12 2 12s0 3.7.5 5.4c.3.9 1 1.6 1.9 1.9 1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4c.9-.3 1.6-1 1.9-1.9.5-1.7.5-5.4.5-5.4ZM10 15.5v-7l6 3.5-6 3.5Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Tautan Cepat</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil Sekolah</a></li>
+            <li><a href="program.html">Program &amp; Ekstrakurikuler</a></li>
+            <li><a href="ppdb.html">Informasi PPDB</a></li>
+            <li><a href="galeri.html">Galeri Kegiatan</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Program</h3>
+          <ul class="footer-links">
+            <li><a href="program.html#akademik">Sains &amp; Teknologi</a></li>
+            <li><a href="program.html#akademik">Sosial &amp; Humaniora</a></li>
+            <li><a href="program.html#akademik">Bahasa &amp; Budaya</a></li>
+            <li><a href="program.html#ekstrakurikuler">Ekstrakurikuler</a></li>
+            <li><a href="ppdb.html#gelombang">Jadwal PPDB</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Hubungi Kami</h3>
+          <ul class="footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>Jalan Cendekia Raya No. 17, Sukamaju, Cendana, Kota Bandung, Jawa Barat 40195</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+              <a href="tel:+62225550177">(022)&nbsp;555&#8209;0177</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+              <a href="mailto:info@sma-cendikia.sch.id">info@sma-cendikia.sch.id</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span>Senin–Jumat, 07.00–16.00 WIB</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span data-current-year>2026</span> SMA Cendikia. Seluruh hak cipta dilindungi.</p>
+        <p class="footer-credit">Dibuat untuk tugas mata kuliah Literasi Digital</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
